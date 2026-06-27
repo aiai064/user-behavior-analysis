@@ -1,0 +1,20 @@
+target/
+tmp/
+
+# Local datasets and generated Hadoop outputs
+user_behavior.csv
+part-*
+_SUCCESS
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
